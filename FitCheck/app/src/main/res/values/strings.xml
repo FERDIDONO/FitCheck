@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">FitCheck</string>
+
+    <string-array name="alert_volume_levels">
+        <item>Low</item>
+        <item>Mid</item>
+        <item>High</item>
+    </string-array>
+
+    <string-array name="confidence_levels">
+        <item>50%</item>
+        <item>60%</item>
+        <item>75%</item>
+        <item>85%</item>
+        <item>95%</item>
+    </string-array>
+
+    <string-array name="gate_options">
+        <item>Gate A</item>
+        <item>Gate B</item>
+        <item>Main Entrance</item>
+    </string-array>
+</resources>
